@@ -1,7 +1,7 @@
 # Basic Employee Onboarding (AD)(RBAC)
 
 ## Problem Statement
-* For this project, I assumed the role of tech specialist at a fictitious company, Northstar Medical Group, who's current Identity Lifecycle workflow was not managed up to standards.  Users were added manually to system and there was no Active Directory, permission and access controls were misplaced or absent, and there were no recorded audit trails or documentation.  
+* For this project, I assumed the role of tech specialist at a fictitious company, Northstar Medical Group, whose current Identity Lifecycle workflow was not managed up to standards.  Users were added manually to system and there was no Active Directory, permission and access controls were misplaced or absent, and there were no recorded audit trails or documentation.  
 
 ## Solution Overview
 * The problem was remedied by creating a new domain for the company and installing and configuring Active Directory Users and Computers.  Four OU's were created, each to represent a department within the company and their policies, while also creating their respective security group to allow access and handle permissions for users, all providing Role Based Access Control to Northstar Medical Group.  A mock ticket was also simulated where a user was configured with the incorrect level of access, where the issue was investigated, resolved, and documented.
