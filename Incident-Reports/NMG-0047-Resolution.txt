@@ -2,7 +2,7 @@
 2. I found Jane was in the Operations OU, but she is supposed to be in the HR OU, because she is a Payroll Specialist.
 3. Jane Cooper is currently a member of Operations-Users.  She should be a member of HR-user
 
-Jane was orginally place in incorrect OU, which in turn assigned her to the wrong security group, and was given the wrong policies and permissions.
+Jane was originally placed in the incorrect OU, which in turn assigned her to the wrong security group, and was given the wrong policies and permissions.
 
 
 Ticket number: NMG-0047
@@ -13,7 +13,7 @@ Root cause: User placed in incorrect OU and security group
 
 Fix applied: Moved user from Operations OU and Operations-Users to HR OU and HR-Users group
 
-Verification: Confirmed resolved by reviewing OU and seucirty group members list and taking screenshots.
+Verification: Confirmed resolved by reviewing OU and security group members list and taking screenshots.
 
 Date resolved: 12-22-26
 
